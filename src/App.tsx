@@ -70,7 +70,7 @@ export default function App() {
       >
         <div className="max-w-4xl mx-auto space-y-6">
           <div className="flex items-center gap-4 border-b pb-4">
-            <img src="https://www.gstatic.com/classroom/logo_square_rounded_48.png" alt="Classroom" className="w-10 h-10" />
+            <img src="https://www.gstatic.com/classroom/logo_square_rounded_48.png" alt="Classroom" className="w-10 h-10" referrerPolicy="no-referrer" />
             <h1 className="text-2xl font-medium text-gray-700">Google Classroom</h1>
           </div>
           <div className="space-y-4">
